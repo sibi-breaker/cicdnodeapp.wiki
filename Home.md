@@ -1,4 +1,4 @@
-Task 1
+**Task 1**
 
 ![Screenshot 2025-01-27 232522](https://github.com/user-attachments/assets/f644d16d-a23d-45ad-a6d5-58cfd7ab58e3)
 
@@ -21,10 +21,10 @@ variable "environment" {
   type        = string
   default     = "dev"
 }
-task 2
-(Please find in this repo itself)
+**task 2**
+**(Please find in this repo itself)**
 
-task 3
+**task 3**
 
 ![image](https://github.com/user-attachments/assets/b0c61e56-f93a-4205-a834-8c494f08b150)
 
